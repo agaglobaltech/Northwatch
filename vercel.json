@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/public/index.html" }
+  ],
+  "crons": [
+    {
+      "path": "/api/sync",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}

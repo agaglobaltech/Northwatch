@@ -1,0 +1,104 @@
+/* Reset and basic setup */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden; /* Prevent scrolling, full app feel */
+}
+
+/* Map takes full screen minus UI */
+#map {
+    height: calc(100vh - 120px);
+    width: 100%;
+    z-index: 1; /* Under UI */
+}
+
+/* UI overlay container */
+#ui-container {
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 1000;
+    position: relative;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#title {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+#lang-toggle {
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+#lang-toggle:active {
+    background: #e0e0e0;
+}
+
+#controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+#sos-btn {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+#sos-btn:active {
+    background: #b71c1c;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transform: translateY(2px);
+}
+
+#status-message {
+    font-size: 0.8rem;
+    color: #666;
+    text-align: center;
+    min-height: 1.2em;
+}
+
+/* Custom Popup Styles */
+.incident-popup h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+}
+.incident-popup p {
+    margin: 3px 0;
+    font-size: 0.9rem;
+}
+.severity-Red { color: #d32f2f; font-weight: bold; }
+.severity-Orange { color: #f57c00; font-weight: bold; }
+.severity-Yellow { color: #fbc02d; font-weight: bold; }
