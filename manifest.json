@@ -1,0 +1,16 @@
+{
+  "name": "North-Watch Map",
+  "short_name": "North-Watch",
+  "description": "Northern Nigerian Security Route Map",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff0000",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

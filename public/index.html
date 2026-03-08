@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>North-Watch Map</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- UI Overlay -->
+  <div id="ui-container">
+    <div class="header">
+      <h1 id="title-text" data-en="North-Watch Map" data-ha="Taswirar North-Watch">North-Watch Map</h1>
+      <button id="lang-toggle">English / Hausa</button>
+    </div>
+
+    <div class="legend">
+      <div><span class="dot red"></span> <span data-en="Red Zone" data-ha="Yankin Hatsari (Red)">Red Zone</span></div>
+      <div><span class="dot orange"></span> <span data-en="Orange Zone" data-ha="Yankin Tsanaki (Orange)">Orange Zone</span></div>
+      <div><span class="dot yellow"></span> <span data-en="Yellow Zone" data-ha="Yankin Kula (Yellow)">Yellow Zone</span></div>
+    </div>
+  </div>
+
+  <button id="sos-btn" data-en="SOS (Send Location)" data-ha="SOS (Aika Wuri)">SOS (Send Location)</button>
+
+  <div id="map"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Main Script -->
+  <script src="/script.js"></script>
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        // We can just define a tiny SW logic directly or point to one. Since we can't create /public/sw.js as per plan,
+        // we'll rely on localstorage cache for offline SWR inside script.js
+        console.log("App ready for offline optimization via localStorage.");
+      });
+    }
+  </script>
+</body>
+</html>

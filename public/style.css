@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f5f5f5;
+  overflow: hidden;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+#ui-container {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  max-width: 400px;
+  pointer-events: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+#lang-toggle {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.legend {
+  font-size: 0.85rem;
+  display: flex;
+  gap: 15px;
+}
+
+.legend > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot.red { background-color: #ff3333; }
+.dot.orange { background-color: #ff9933; }
+.dot.yellow { background-color: #ffcc00; }
+
+#sos-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  background-color: #d90000;
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px rgba(217, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+#sos-btn:active {
+  background-color: #b30000;
+  transform: translateY(2px);
+}
